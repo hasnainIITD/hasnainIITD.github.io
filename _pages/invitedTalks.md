@@ -2,7 +2,7 @@
 layout: page
 title: invited talks
 permalink: /talks/
-description: Some of the recent talks and presentations I gave.
+description: Selected invited talks and presentations on applied AI, optimisation, and transport systems.
 nav: false
 nav_order: 6
 display_categories:

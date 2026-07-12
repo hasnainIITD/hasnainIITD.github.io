@@ -4,7 +4,7 @@ title: Real-Time Air Traffic Control RADAR Simulator
 description: 
 img: assets/img/radar.jpg
 importance: 2
-category: intelligent transportation systems
+category: teaching
 ---
 
 Due to its strategic importance, Singapore is controlling the air traffic flows to and from its neighbouring countries, including Malaysia and Indonesia and covers the South China Sea. 

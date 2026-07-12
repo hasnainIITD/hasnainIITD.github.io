@@ -4,7 +4,7 @@ title: ATC Tower Operations and Flight Sequencing
 description: 
 img: assets/img/tower2.jpg
 importance: 3
-category: intelligent transportation systems
+category: teaching
 ---
 
 Due to its strategic importance, Singapore is controlling the air traffic flows to and from its neighbouring countries, including Malaysia and Indonesia and covers the South China Sea. 
