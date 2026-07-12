@@ -6,14 +6,14 @@ title: Hasnain Ali #the website title (if blank, full name will be used instead)
 first_name: Hasnain
 middle_name: 
 last_name: Ali
-email: hasnain.ali@ntu.edu.sg
-description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
+email: hasnain.mit14@gmail.com
+description: >
+  Applied AI, optimisation, and data systems specialist working on transport operations, simulation, decision support, and LLM systems.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
   Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
-keywords: jekyll, jekyll-theme, academic-website, portfolio-website  # add your own keywords or leave empty
+keywords: applied ai, data science, optimisation, transport analytics, llm systems, rag, mlops, simulation, operations research  # add your own keywords or leave empty
 
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️  # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
@@ -67,17 +67,17 @@ og_image: # The site-wide (default for all links) Open Graph preview image
 # Social integration
 # -----------------------------------------------------------------------------
 
-github_username: https://github.com/Capitolhill # your GitHub user name
+github_username: hasnainIITD # your GitHub user name
 gitlab_username: # your GitLab user name
 twitter_username: # your Twitter handle
 mastodon_username: # your mastodon instance+username in the format instance.tld/@username
-linkedin_username: linkedin.com/in/hasnainalik # your LinkedIn user name
+linkedin_username: hasnainalik # your LinkedIn user name
 telegram_username: # your Telegram user name
 scholar_userid: https://scholar.google.com/citations?user=7gkNRBYAAAAJ&hl=en&oi=ao # your Google Scholar ID
 semanticscholar_id: # your Semantic Scholar ID
 whatsapp_number: # your WhatsApp number (full phone number in international format. Omit any zeroes, brackets, or dashes when adding the phone number in international format.)
-orcid_id: # your ORCID ID
-medium_username: # your Medium username
+orcid_id: https://www.scopus.com/authid/detail.uri?authorId=57212432250 # your ORCID ID
+medium_username: hasnain.ali_20931 # your Medium username
 quora_username: # your Quora username
 publons_id: # your ID on Publons
 research_gate_profile: https://www.researchgate.net/profile/Hasnain-Ali-7 # your profile on ResearchGate
@@ -113,9 +113,9 @@ bing_site_verification:  # out your bing-site-verification ID (Bing Webmaster)
 # Blog
 # -----------------------------------------------------------------------------
 
-blog_name: Talks and Presentations # al-folio blog_name will be displayed in your blog page
-blog_nav_title: invited talks # your blog must have a title for it to be displayed in the nav bar
-blog_description: # My online/offline talks and presentations. # a simple whitespace theme for academics
+blog_name: Field Notes on Applied AI, Optimisation, and LLM Systems # al-folio blog_name will be displayed in your blog page
+blog_nav_title: writing # your blog must have a title for it to be displayed in the nav bar
+blog_description: Reproducible notes from building data, optimisation, and LLM systems. # a simple whitespace theme for academics
 permalink: /blog/:year/:title/
 
 # Pagination
@@ -145,9 +145,9 @@ disqus_shortname: al-folio # put your disqus shortname
 # External sources.
 # If you have blog posts published on medium.com or other exteranl sources,
 # you can display them in your blog by adding a link to the RSS feed.
-# external_sources:
-#   - name: medium.com
-#     rss_url: https://medium.com/@al-folio/feed
+external_sources:
+  - name: medium.com
+    rss_url: https://medium.com/feed/@hasnain.ali_20931
 
 # -----------------------------------------------------------------------------
 # Collections

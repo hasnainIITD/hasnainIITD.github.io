@@ -1,11 +1,11 @@
 ---
 layout: page
-title: teaching
+title: projects
 permalink: /projects/
-description: I have tutored data science and intelligent transportation systems courses.
+description: Reproducible projects in applied AI, transport optimisation, LLM systems, and analytics engineering.
 nav: true
 nav_order: 2
-display_categories: [data science, intelligent transportation systems]
+display_categories: [open-source software, llm systems, analytics engineering, transport ai, teaching]
 horizontal: false
 ---
 
