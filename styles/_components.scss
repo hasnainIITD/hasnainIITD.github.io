@@ -165,3 +165,9 @@ main.content h2.listing-title { font-size: 1.25rem; line-height: 1.2; margin: 0;
 
 // The page description is for search results and link previews; the subtitle already says it on the page.
 #title-block-header .description { display: none; }
+// The home page's <main> landmark is a plain wrapper: no space of its own, and its sections keep the
+// spacing they had as direct children of #quarto-content (Quarto's `#quarto-content > *` rule).
+#main-content { margin: 0; padding: 0; }
+#main-content > #title-block-header:empty { display: none; }
+#quarto-content #main-content > * { padding-top: 0; }
+@media (min-width: 992px) { #quarto-content #main-content > * { padding-top: 14px; } }
