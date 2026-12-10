@@ -81,7 +81,6 @@ listing:
 <div class="row-t"><div class="when">2022 to 2026</div><div class="what"><strong>Research Fellow (Data Scientist)</strong><span>Nanyang Technological University, Singapore</span></div></div>
 <div class="row-t"><div class="when">2018 to 2022</div><div class="what"><strong>PhD, airport operations and machine learning</strong><span>Nanyang Technological University, Singapore</span></div></div>
 <div class="row-t"><div class="when">2016 to 2018</div><div class="what"><strong>MTech, Civil Engineering</strong><span>Indian Institute of Technology Delhi</span></div></div>
-<div class="row-t"><div class="when">2014 to 2016</div><div class="what"><strong>Engineer</strong><span>Larsen &amp; Toubro, India</span></div></div>
 </div>
 <p class="tools">Tools: Python, SQL, PySpark, Databricks, advanced Excel including macros, Gurobi, CPLEX.</p>
 <p class="more"><a href="about.html">More about me</a> · <a href="papers.html">Selected papers</a></p>
