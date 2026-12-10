@@ -1,0 +1,41 @@
+---
+title: "Selected papers"
+subtitle: "Research on airport operations, optimisation and machine learning, 2019 to 2026."
+aliases:
+  - /publications/
+---
+
+The full list is on [Google Scholar](https://scholar.google.com/citations?user=7gkNRBYAAAAJ). My doctoral thesis is in the [Nanyang Technological University repository](https://hdl.handle.net/10356/160021).
+
+## 2026
+
+::: {.pubs-wrap}
+- <span class="t">Reduced taxi delays with Intelligent Departure Metering Advisory Tool (I-MATE).</span><br><span class="m">H. Ali, D.-T. Pham, S. Alam, B. Hilburn. *IEEE Transactions on Human-Machine Systems*, 2026. [doi:10.1109/THMS.2026.3678568](https://doi.org/10.1109/THMS.2026.3678568)</span>
+- <span class="t">Machine learning algorithms and models for the airport gate assignment problem: a systematic literature review.</span><br><span class="m">H. Ali, K. Dönmez, W. L. Lim, S. Alam. *Transportation Research Part E*, 2026. [doi:10.1016/j.tre.2026.104734](https://doi.org/10.1016/j.tre.2026.104734)</span>
+:::
+
+## 2025
+
+::: {.pubs-wrap}
+- <span class="t">Human-AI hybrids in safety-critical systems: concept, definitions and perspectives from air traffic management.</span><br><span class="m">H. Ali, D.-T. Pham, S. Alam, M. Schultz, M. Z. Li, Y. Wang, E. Itoh, V. Duong. *Advanced Engineering Informatics*, 2025.</span>
+- <span class="t">Spatial-temporal dynamics of airside congestion: a macroscopic fundamental diagram perspective.</span><br><span class="m">H. Ali, X. T. Hoo, V. P. Thai, D.-T. Pham, S. Alam. *Journal of Air Transport Management*, 2025.</span>
+:::
+
+## 2024
+
+::: {.pubs-wrap}
+- <span class="t">Toward greener and sustainable airside operations: a deep reinforcement learning approach to pushback rate control for mixed-mode runways.</span><br><span class="m">H. Ali, D.-T. Pham, S. Alam. *IEEE Transactions on Intelligent Transportation Systems*, 2024.</span>
+- <span class="t">Intelligent Departure Metering Advisory Tool (I-MATE) for airport airside congestion management.</span><br><span class="m">H. Ali, S. Alam. Muslims in ML workshop at NeurIPS, 2024. [Paper](https://openreview.net/pdf?id=wJjoa2soDY)</span>
+:::
+
+## 2022
+
+::: {.pubs-wrap}
+- <span class="t">A deep reinforcement learning approach for airport departure metering under spatial-temporal airside interactions.</span><br><span class="m">H. Ali, D.-T. Pham, M. Schultz, S. Alam. *IEEE Transactions on Intelligent Transportation Systems*, 2022. [Journal page](https://ieeexplore.ieee.org/document/9906869/)</span>
+:::
+
+## 2019
+
+::: {.pubs-wrap}
+- <span class="t">A passenger-centric model for reducing missed connections at low cost airports with gates reassignment.</span><br><span class="m">H. Ali, Y. Guleria, S. Alam, M. Schultz. *IEEE Access*, 2019. [Journal page](https://ieeexplore.ieee.org/document/8918374)</span>
+:::

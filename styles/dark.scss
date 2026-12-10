@@ -1,0 +1,38 @@
+/*-- scss:defaults --*/
+$body-bg: #12181e;
+$body-color: #e9e5dc;
+$link-color: #5fb7c4;
+$link-decoration: none;
+$link-hover-decoration: underline;
+$font-family-sans-serif: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+$headings-font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+$headings-color: #f2eee6;
+$font-size-base: 1.0625rem;
+$line-height-base: 1.65;
+$navbar-bg: #12181e;
+$navbar-fg: #e9e5dc;
+$navbar-hl: #5fb7c4;
+$footer-bg: #12181e;
+$footer-fg: #a3afb9;
+$border-color: #2b3743;
+$code-color: #8fd0da;
+$code-bg: #1a232c;
+
+/*-- scss:rules --*/
+:root {
+  --ink: #e9e5dc;
+  --paper: #12181e;
+  --card: #1a232c;
+  --line: #2b3743;
+  --soft: #17262b;
+  --mute: #a3afb9;
+  --accent: #5fb7c4;
+  --accent-ink: #0b1116;
+  --band: #0a0f13;
+  --band-ink: #eee9df;
+  --band-muted: rgba(238, 233, 223, 0.74);
+  --band-line: rgba(255, 255, 255, 0.14);
+  --band-accent: #8fd0da;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 10px 28px rgba(0, 0, 0, 0.35);
+}
+@import "components";

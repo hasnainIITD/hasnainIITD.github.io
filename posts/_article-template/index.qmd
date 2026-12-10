@@ -1,0 +1,58 @@
+---
+# HOW TO USE THIS TEMPLATE
+# 1. Copy this whole folder to posts/ and rename the copy, for example posts/2027-03-multiple-testing/
+#    (Folders that start with an underscore are never published, so this template stays private.)
+# 2. Fill in the front matter and replace every sentence in square brackets.
+# 3. Run `quarto preview`, read it once as a stranger would, then commit and push.
+title: "[Title: say the claim, not the topic]"
+subtitle: "[One line on what the reader will be able to do afterwards]"
+date: 2027-01-01
+categories: [Statistics]
+description: "[Two lines for the Writing page and for link previews.]"
+toc: true
+toc-title: "On this page"
+toc-location: right
+reference-location: margin
+citation-location: margin
+---
+
+::: {.meta-line}
+[Date] · [About 8 minutes] · [Tags]
+:::
+
+::: {.summary-box}
+<p class="label">Summary</p>
+
+[Three sentences: the question, the answer, and the one condition under which the answer fails.]
+:::
+
+## Why it matters for a decision
+
+[Who has to choose something, and what goes wrong if they misread this.]
+
+## A worked example
+
+[Use public data only. Nothing from the Department or any restricted source.]
+
+[A figure or a short table goes here. Say what the reader should notice before they look.]
+
+## How it works
+
+[The method in plain words first, then the detail.][^1]
+
+## Assumptions, and where it breaks
+
+[List each assumption and one realistic way it fails.]
+
+::: {.not-show}
+<p class="label">What this does not show</p>
+
+[The limits of the example: what the data cannot say, what was not tested, who is missing.]
+:::
+
+## Further reading
+
+- [Source one]
+- [Source two]
+
+[^1]: [A footnote or margin note. These appear in the margin on wide screens.]

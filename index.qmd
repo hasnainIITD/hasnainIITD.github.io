@@ -1,0 +1,93 @@
+---
+pagetitle: "Hasnain Ali | Data analyst for public decisions"
+description: "Senior Data Analyst, Department of Education (Victoria). I turn complex, imperfect data into evidence people can act on, and I say plainly what the data cannot show."
+page-layout: custom
+toc: false
+aliases:
+  - /news/
+  - /repositories/
+listing:
+  - id: home-writing
+    contents:
+      - writing-external.yml
+      - posts
+    type: table
+    fields: [date, title]
+    sort: "date desc"
+    max-items: 3
+    sort-ui: false
+    filter-ui: false
+    categories: false
+---
+
+<section class="hero">
+{{< include assets/dots.html >}}
+<div class="wrap">
+<div class="hero-text">
+<p class="eyebrow">Hasnain Ali, PhD · Senior Data Analyst, Department of Education (Victoria)</p>
+<h1>I turn complex, imperfect data into evidence people can act on.</h1>
+<p class="sub">And I say plainly what the data cannot show. I work on questions where public services must decide with incomplete information.</p>
+<div class="btn-row"><a class="cta" href="#work">See selected work</a><a class="cta ghost" href="https://www.linkedin.com/in/hasnainalik/">LinkedIn</a><a class="cta ghost" href="https://github.com/Capitolhill">GitHub</a></div>
+</div>
+<div class="portrait"><img src="assets/headshot.jpg" alt="Hasnain Ali" width="260" height="260"></div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<p class="kicker">How I work</p>
+<h2>Three questions I ask of any dataset.</h2>
+<div class="q reveal"><div class="n">1</div><div><h3>What can this data honestly support?</h3><p>A number is only as good as the question it can answer. I write where an analysis stops next to the result, not in a footnote.</p><p><a href="work.html#airport">An advisory tool tested with air traffic controllers</a></p></div></div>
+<div class="q reveal"><div class="n">2</div><div><h3>Who and what is missing from these records?</h3><p>Gaps are rarely random. Missing causes, small populations and years nobody measured can each point a decision the wrong way.</p><p><a href="work.html#road-safety">Road crash reports</a> · <a href="work.html#public-data">Closing the Gap</a></p></div></div>
+<div class="q reveal"><div class="n">3</div><div><h3>What would someone do differently on Monday?</h3><p>Evidence earns its place when it changes a choice: which team to support, which service to fund, which question to ask next.</p><p><a href="work.html#delivery">Reporting a director could act on</a></p></div></div>
+</div>
+</section>
+
+<section class="section wrap reveal" id="what">
+<h2>What I do</h2>
+<div class="trio">
+<div><h3>Find what the data can support</h3><p>Linking, cleaning and testing messy records until a number can be trusted, and saying where it stops.</p></div>
+<div><h3>Turn it into a decision</h3><p>Models and simulations for operations, framed around the choice someone has to make.</p></div>
+<div><h3>Test it with the people who use it</h3><p>Studies with the users of a tool, so advice is judged by those who must act on it.</p></div>
+</div>
+</section>
+
+<section class="section wrap" id="work">
+<h2 class="reveal">Selected work</h2>
+<div class="cards">
+<article class="card-s feature reveal"><p class="tag">Education policy</p><h3><a href="work.html#education">Where do young people go after school?</a></h3><p>Analysing post-school pathways and outcomes with linked data, in Python and PySpark. Method and scope only; findings stay within the Department.</p><span class="go">Read the story</span></article>
+<article class="card-s reveal"><p class="tag">Public data</p><h3><a href="work.html#public-data">What a Closing the Gap chart can and cannot say</a></h3><p>Youth engagement in work, study or training for Aboriginal and Torres Strait Islander people, built from published data with its limits written beside it. Code is open.</p><span class="go">Read the story</span></article>
+<article class="card-s reveal"><p class="tag">Airport operations</p><h3><a href="work.html#airport">Advice air traffic controllers can question</a></h3><p>I-MATE, a deep reinforcement learning tool for aircraft pushback timing, tested with seven certified controllers. In pre-operational testing.</p><span class="go">Read the story</span></article>
+<article class="card-s reveal"><p class="tag">Road safety</p><h3><a href="work.html#road-safety">What road crash reports leave out</a></h3><p>Newspaper crash reports coded to show how gaps and reporting bias could mislead safety policy.</p><span class="go">Read the story</span></article>
+<article class="card-s reveal"><p class="tag">Engineering delivery</p><h3><a href="work.html#delivery">Reporting a director could act on</a></h3><p>Management reports in advanced Excel across 10 project teams on a fusion energy project, used to decide where to help and where to hold to account.</p><span class="go">Read the story</span></article>
+</div>
+</section>
+
+<section class="section wrap reveal" id="writing">
+<h2>Writing</h2>
+
+::: {#home-writing}
+:::
+
+<p class="more"><a href="writing.html">All writing</a></p>
+</section>
+
+<section class="section wrap reveal" id="background">
+<h2>Background</h2>
+<div class="timeline">
+<div class="row-t"><div class="when">2026 to now</div><div class="what"><strong>Senior Data Analyst</strong><span>Department of Education, Victoria</span></div></div>
+<div class="row-t"><div class="when">2022 to 2026</div><div class="what"><strong>Research Fellow (Data Scientist)</strong><span>Nanyang Technological University, Singapore</span></div></div>
+<div class="row-t"><div class="when">2018 to 2022</div><div class="what"><strong>PhD, airport operations and machine learning</strong><span>Nanyang Technological University, Singapore</span></div></div>
+<div class="row-t"><div class="when">2016 to 2018</div><div class="what"><strong>MTech, Civil Engineering</strong><span>Indian Institute of Technology Delhi</span></div></div>
+<div class="row-t"><div class="when">2014 to 2016</div><div class="what"><strong>Engineer</strong><span>Larsen &amp; Toubro, India</span></div></div>
+</div>
+<p class="tools">Tools: Python, SQL, PySpark, Databricks, advanced Excel including macros, Gurobi, CPLEX.</p>
+<p class="more"><a href="about.html">More about me</a> · <a href="papers.html">Selected papers</a></p>
+</section>
+
+<section class="section wrap home-end reveal">
+<div class="cta-band">
+<div><h2>Work with public data</h2><p>If you work on insights, analytics or data science for public services, send me a message on LinkedIn.</p></div>
+<a class="cta" href="https://www.linkedin.com/in/hasnainalik/">Message me on LinkedIn</a>
+</div>
+</section>

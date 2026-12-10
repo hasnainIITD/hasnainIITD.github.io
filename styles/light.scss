@@ -1,0 +1,38 @@
+/*-- scss:defaults --*/
+$body-bg: #faf8f4;
+$body-color: #1b2733;
+$link-color: #0b5563;
+$link-decoration: none;
+$link-hover-decoration: underline;
+$font-family-sans-serif: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+$headings-font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+$headings-color: #1b2733;
+$font-size-base: 1.0625rem;
+$line-height-base: 1.65;
+$navbar-bg: #faf8f4;
+$navbar-fg: #1b2733;
+$navbar-hl: #0b5563;
+$footer-bg: #faf8f4;
+$footer-fg: #53606b;
+$border-color: #dcd8cf;
+$code-color: #0b5563;
+$code-bg: #efece5;
+
+/*-- scss:rules --*/
+:root {
+  --ink: #1b2733;
+  --paper: #faf8f4;
+  --card: #ffffff;
+  --line: #dcd8cf;
+  --soft: #e6efef;
+  --mute: #53606b;
+  --accent: #0b5563;
+  --accent-ink: #ffffff;
+  --band: #1b2733;
+  --band-ink: #f4f1ea;
+  --band-muted: rgba(244, 241, 234, 0.78);
+  --band-line: rgba(255, 255, 255, 0.16);
+  --band-accent: #8fd0da;
+  --shadow: 0 1px 2px rgba(27, 39, 51, 0.05), 0 10px 28px rgba(27, 39, 51, 0.08);
+}
+@import "components";

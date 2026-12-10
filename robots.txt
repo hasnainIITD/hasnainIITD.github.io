@@ -1,7 +1,23 @@
----
-permalink: /robots.txt
----
+# Search engines and people are welcome.
 User-agent: *
-Disallow:
+Allow: /
 
-Sitemap: {{ site.baseurl | prepend: site.url }}/sitemap.xml
+# Ask AI training crawlers not to collect this site. Only well-behaved crawlers obey this file.
+User-agent: GPTBot
+Disallow: /
+User-agent: CCBot
+Disallow: /
+User-agent: ClaudeBot
+Disallow: /
+User-agent: anthropic-ai
+Disallow: /
+User-agent: Google-Extended
+Disallow: /
+User-agent: Applebot-Extended
+Disallow: /
+User-agent: Bytespider
+Disallow: /
+User-agent: Meta-ExternalAgent
+Disallow: /
+
+Sitemap: https://hasnainiitd.github.io/sitemap.xml
