@@ -1,0 +1,92 @@
+---
+title: "Work"
+description: "Hasnain Ali's work in five stories: education policy, Closing the Gap public data, airport operations, road safety and engineering delivery. The question, what I did, what it gave, and what it does not show."
+subtitle: "Five stories: the question, what I did, what it gave, and what it does not show."
+aliases:
+  - /projects/
+toc: true
+toc-title: "On this page"
+toc-depth: 2
+---
+
+::: {.story}
+<p class="tag">Education policy</p>
+
+## Where do young people go after school? {#education}
+
+**The question.** What happens to young people after secondary school, and how do outcomes differ between groups of them?
+
+**What I do.** I own the analysis of post-school outcomes up to age 27 for the Department of Education (Victoria). The work uses linked administrative data in a secure research environment, in Python and PySpark, and every result passes output clearance before it leaves. Much of it is making definitions hold, so that a result means the same thing to the analyst and to the policy team reading it.
+
+::: {.limit}
+**What I do not show here.** Findings, counts and figures. Those belong to the Department, so this page describes the method and the scope only.
+:::
+:::
+
+::: {.story}
+<p class="tag">Public data</p>
+
+## What a Closing the Gap chart can and cannot say {#public-data}
+
+**The question.** Are young Aboriginal and Torres Strait Islander people in Victoria fully engaged in work, study or training, and is that moving towards the national target of 67% by 2031?
+
+**What I did.** I built a public chart and a reproducible pipeline from published Productivity Commission data (Closing the Gap Information Repository, Table CtG7A.1, drawn from the Australian Bureau of Statistics Census, 2001 to 2021). The scripts download, process, test and publish the chart. The code is open under the MIT licence and the data carry their original Creative Commons Attribution (CC BY 4.0) licence.
+
+**What it gave.** In 2021, 65.5% of Aboriginal Victorians aged 15 to 24 were fully engaged, up from 59.7% in 2001. Nationally the figure was 58.0%, against a trajectory of 60.5% for that year.
+
+::: {.limit}
+**What it does not show.** Census values arrive once every five years, so the straight lines on the chart imply values nobody measured. A trajectory exists only for Australia, so the chart cannot say whether Victoria is on track. The rates are crude, not age-standardised, and the Victorian count (11,267 young people in 2021) calls for caution. I used published, aggregated data only, did not link it to anything else, and acknowledged the Maiam nayri Wingara Indigenous Data Sovereignty principles. I am not Aboriginal or Torres Strait Islander, and I say so in the project.
+:::
+
+<p class="links"><a href="https://datawrapper.dwcdn.net/Kryhl/">See the chart</a> · <a href="https://github.com/Capitolhill/ctg-youth-engagement">Read the code and notes</a></p>
+:::
+
+::: {.story}
+<p class="tag">Airport operations</p>
+
+## Advice air traffic controllers can question {#airport}
+
+**The question.** Could advice on when to push aircraft back from their gates cut taxi delay at a busy airport, and would controllers trust and use it?
+
+**What I did.** I analysed more than 62 million surveillance and schedule records from Singapore Changi Airport to see where delay arose, and built simulators to test pushback policies. I then led development of I-MATE (Intelligent Departure Metering Advisory Tool), a deep reinforcement learning tool that advises when aircraft should push back, and ran an exploratory study with seven certified air traffic controllers.
+
+**What it gave.** In simulation, taxi-out delay was about 44% lower in medium-density traffic. In real-time simulation with certified controllers, taxi delay was 25.6% lower as compliance with I-MATE advice rose, and runway throughput was 3.2% lower. Controllers rated usefulness, reliability and accuracy highly and transparency more moderately, and they often cleared one area at a time where the tool optimised the whole airfield. The study is published in IEEE Transactions on Human-Machine Systems.
+
+::: {.limit}
+**What it does not show.** That the tool caused the lower delay. Both compared scenarios used I-MATE, there were seven controllers, and the scenario order was fixed. I-MATE is in pre-operational testing and is not in use at Changi.
+:::
+:::
+
+::: {.story}
+<p class="tag">Road safety</p>
+
+## What road crash reports leave out {#road-safety}
+
+**The question.** Can crash reports in national newspapers guide road safety policy in India?
+
+**What I did.** At the Transportation Research and Injury Prevention Programme at the Indian Institute of Technology Delhi, I compiled and coded road crash reports from national newspapers.
+
+**What it gave.** Evidence of systematic gaps, such as missing causes and times of day, and of reporting bias that could mislead a safety policy built on those reports.
+
+::: {.limit}
+**What it does not show.** What happens on the road. Newspapers report selectively, so the sample describes what gets reported.
+:::
+:::
+
+::: {.story}
+<p class="tag">Engineering delivery</p>
+
+## Reporting a director could act on {#delivery}
+
+**The question.** Which of ten project teams needed support, and which needed to be held to account?
+
+**What I did.** In a management information role at Larsen &amp; Toubro on the cryostat for ITER, an international fusion energy project, I wrote progress reports in advanced Excel, with many macros, covering ten project teams. They went to the project director for almost a year.
+
+**What it gave.** The director's decisions on where to help and where to hold to account drew on these reports.
+
+::: {.limit}
+**What it does not show.** Results. It was ten years ago, in engineering rather than policy, and I do not quote figures from it.
+:::
+:::
+
+More of my research is in the [selected papers](papers.qmd). The [about page](about.qmd) has the longer story.

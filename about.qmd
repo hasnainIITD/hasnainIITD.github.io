@@ -1,0 +1,46 @@
+---
+title: "About"
+description: "About Hasnain Ali, a data analyst in Melbourne who works where decisions outrun the evidence: background, how I think about evidence, teaching and talks."
+subtitle: "A data analyst in Melbourne who works where decisions outrun the evidence."
+---
+
+I am Hasnain, a data analyst in Melbourne. I work on questions where someone has to decide with incomplete evidence, and my job is to say what the data supports and where it stops.
+
+## What I do now
+
+Since October 2026 I have been a Senior Data Analyst at the Department of Education (Victoria), analysing what happens to young people after school. The data are linked and held in a secure environment, so I describe the method on this site and not the findings. Those belong to the Department.
+
+## How I got here
+
+I trained as a mechanical engineer. At Larsen & Toubro in India I reported progress on the cryostat for ITER, a fusion energy project, to the project director. A master's in civil engineering at the Indian Institute of Technology Delhi took me into road safety research, where I coded newspaper crash reports and saw how much missing data can mislead a policy.
+
+I then moved to Singapore for a PhD at Nanyang Technological University on airport operations and machine learning, and stayed on as a research fellow for four years. There I led the development of a decision-support tool for air traffic controllers and tested it with certified controllers. In 2026 I moved to Melbourne and joined the Department of Education.
+
+## How I think about evidence
+
+- **Start from the decision.** I ask what will be decided, by whom and by when, before I open the data.
+- **Check the records first.** Definitions, linkage and missing values can change an answer, so I treat data quality as part of the analysis.
+- **Keep association and cause apart.** I avoid causal language unless the design supports it, and I put the limits next to the result.
+- **Write for the person who acts.** I lead with the effect on the decision, in the reader's words, and keep the method behind it.
+
+## Learning now
+
+How to persuade policy audiences, through a University of Melbourne micro-credential, and how to design analyses that can support causal claims.
+
+## Teaching and talks
+
+I taught at Nanyang Technological University between 2019 and 2025: Airport Operations and Systems, Introduction to Data Science and AI, and air traffic control laboratories. I co-supervised six research students (one PhD, two master's and three undergraduate) across three institutions. I have run workshops on scientific presentation and on data exploration with Python, and given invited talks at [Optimization4All](https://youtu.be/m-ihxBsfz6g) (August 2025) and an [OPTIMA research seminar at the University of Melbourne](https://youtu.be/lwNlD7z4Ll8) (2026).
+
+## Other work
+
+- Winner, OPTIMA 2026 hackathon on airport scheduling, with Andrey Sherstyuk. OPTIMA is the Australian Research Council Training Centre in Optimisation Technologies, Integrated Methodologies and Applications.
+- Program Chair, AI for Air Transportation workshop at AAAI-26, the Association for the Advancement of Artificial Intelligence conference, Singapore.
+- Reviewer for IEEE Transactions on Intelligent Transportation Systems, Transportation Research Part C, Advanced Engineering Informatics and other journals.
+
+## Read more
+
+[Work](work.qmd) · [Writing](writing.qmd) · [Selected papers](papers.qmd)
+
+## Say hello
+
+The best way to reach me is [LinkedIn](https://www.linkedin.com/in/hasnainalik/). My code is on [GitHub](https://github.com/Capitolhill).

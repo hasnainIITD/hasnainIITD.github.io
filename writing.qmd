@@ -1,0 +1,21 @@
+---
+title: "Writing"
+description: "Writing by Hasnain Ali on data, statistics and decisions, including articles published on Medium."
+subtitle: "Finished pieces on data, statistics and decisions."
+aliases:
+  - /blog/
+listing:
+  contents:
+    - writing-external.yml
+    - posts
+  type: default
+  sort: "date desc"
+  fields: [date, title, description, categories]
+  categories: false
+  sort-ui: false
+  filter-ui: false
+  feed: true
+page-layout: full
+---
+
+Earlier articles are on Medium. New pieces will be published here first.

@@ -1,0 +1,173 @@
+// Shared rules. Colours come from CSS variables set in light.scss and dark.scss.
+
+html { scroll-padding-top: 84px; }
+body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+h1, h2, h3, h4 { letter-spacing: -0.01em; }
+a { text-underline-offset: 3px; text-decoration-thickness: 1px; }
+::selection { background: var(--accent); color: var(--accent-ink); }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
+
+// ---------- Navigation and footer ----------
+.navbar { border-bottom: 1px solid var(--line); }
+.navbar .navbar-brand .navbar-title { font-family: "Source Serif 4", Georgia, serif; font-weight: 700; font-size: 1.3rem; letter-spacing: -0.01em; color: var(--ink); }
+.navbar .nav-link { font-size: 0.95rem; font-weight: 500; color: var(--ink); min-height: 44px; display: flex; align-items: center; }
+.navbar .nav-link:hover { color: var(--accent); }
+.navbar .nav-link.active { color: var(--ink); box-shadow: inset 0 -2px 0 var(--accent); }
+.nav-footer { border-top: 1px solid var(--line) !important; padding: 28px 0 !important; font-size: 0.9rem; color: var(--mute); }
+.nav-footer a { color: var(--mute); }
+.nav-footer a:hover { color: var(--accent); }
+
+// ---------- Motion ----------
+.js .reveal { opacity: 0; transform: translateY(14px); transition: opacity .7s ease, transform .7s ease; }
+.js .reveal.in, .js.no-reveal .reveal { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .js .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+  .hero-dots circle { animation: none !important; }
+}
+
+// ---------- Home: layout ----------
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 32px; }
+.section, .wrap.section { padding-top: 96px; }
+.section > h2, .h2-serif { font-family: "Source Serif 4", Georgia, serif; font-size: 2rem; line-height: 1.2; margin: 0 0 28px; font-weight: 700; border: 0; padding: 0; }
+.eyebrow { margin: 0; font-size: 0.95rem; font-weight: 600; color: var(--accent); }
+section[id], div[id] { scroll-margin-top: 84px; }
+
+// ---------- Home: hero ----------
+.hero { position: relative; background: var(--soft); overflow: hidden; border-bottom: 1px solid var(--line); }
+.hero .wrap { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 40px 64px; padding-top: 92px; padding-bottom: 92px; }
+.hero-dots { position: absolute; right: -60px; top: -40px; width: 820px; max-width: 78vw; height: auto; pointer-events: none;
+  -webkit-mask-image: linear-gradient(to left, #000 25%, transparent 92%); mask-image: linear-gradient(to left, #000 25%, transparent 92%); }
+.hero-dots circle { fill: var(--ink); opacity: 0.17; }
+.hero-dots circle.a { fill: var(--accent); opacity: 0.85; animation: pulse 5s ease-in-out infinite; }
+.hero-dots circle.a:nth-of-type(2n) { animation-delay: 1.2s; }
+.hero-dots circle.a:nth-of-type(3n) { animation-delay: 2.4s; }
+@keyframes pulse { 0%, 100% { opacity: 0.85; } 50% { opacity: 0.35; } }
+.hero-text { position: relative; z-index: 1; flex: 1 1 520px; display: flex; flex-direction: column; gap: 22px; }
+.hero h1 { font-family: "Source Serif 4", Georgia, serif; font-size: clamp(2.3rem, 4.8vw, 3.5rem); line-height: 1.1; margin: 0; max-width: 17em; font-weight: 700; }
+.hero .sub { margin: 0; font-size: 1.2rem; line-height: 1.55; color: var(--mute); max-width: 36em; }
+.btn-row { display: flex; flex-wrap: wrap; gap: 12px; padding-top: 8px; }
+.cta { display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 8px; font-weight: 600; font-size: 1rem; text-decoration: none !important; background: var(--accent); color: var(--accent-ink) !important; border: 1.5px solid var(--accent); transition: transform .15s ease, box-shadow .15s ease; }
+.cta:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+.cta.ghost { background: transparent; color: var(--accent) !important; }
+.portrait { position: relative; z-index: 1; flex: 0 0 auto; margin: 0 auto; }
+.portrait img { display: block; width: 260px; height: 260px; border-radius: 50%; object-fit: cover; border: 6px solid var(--card); box-shadow: 0 0 0 2px var(--accent), var(--shadow); }
+
+// ---------- Home: the three questions ----------
+.band { background: var(--band); color: var(--band-ink); margin-top: 72px; }
+.band .wrap { padding-top: 84px; padding-bottom: 92px; }
+.band .kicker { margin: 0 0 8px; color: var(--band-accent); font-weight: 600; font-size: 0.85rem; letter-spacing: 0.1em; text-transform: uppercase; }
+.band h2 { font-family: "Source Serif 4", Georgia, serif; font-size: 1.1rem; font-weight: 400; font-style: italic; color: var(--band-muted); margin: 0 0 24px; border: 0; padding: 0; }
+.q { display: grid; grid-template-columns: 56px 1fr; gap: 6px 20px; padding: 38px 0; border-top: 1px solid var(--band-line); }
+.q .n { font-family: "Source Serif 4", Georgia, serif; font-size: 1.15rem; color: var(--band-accent); padding-top: 0.75rem; }
+.q h3 { font-family: "Source Serif 4", Georgia, serif; font-size: clamp(1.6rem, 3.4vw, 2.4rem); line-height: 1.18; margin: 0 0 12px; font-weight: 600; color: var(--band-ink); }
+.q p { margin: 0 0 10px; max-width: 58ch; color: var(--band-muted); font-size: 1.05rem; line-height: 1.6; }
+.q a { color: var(--band-accent); font-weight: 600; }
+@media (max-width: 576px) { .q { grid-template-columns: 1fr; } .q .n { padding-top: 0; } }
+
+// ---------- Home: what I do ----------
+.trio { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 32px; }
+.trio h3 { font-size: 1.2rem; margin: 0 0 8px; font-weight: 600; }
+.trio p { margin: 0; color: var(--mute); line-height: 1.6; }
+.trio > div { border-top: 3px solid var(--accent); padding-top: 18px; }
+
+// ---------- Home and Work: cards ----------
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 24px; }
+.card-s { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 10px; transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+.card-s:hover { transform: translateY(-3px); box-shadow: var(--shadow); border-color: var(--accent); }
+.card-s.feature { grid-column: 1 / -1; background: var(--soft); }
+.card-s .tag { margin: 0; font-size: 0.85rem; font-weight: 600; color: var(--accent); }
+.card-s h3 { font-family: "Source Serif 4", Georgia, serif; font-size: 1.5rem; line-height: 1.25; margin: 0; font-weight: 600; }
+.card-s h3 a { color: var(--ink); text-decoration: none; }
+.card-s h3 a::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
+.card-s p { margin: 0; color: var(--mute); line-height: 1.6; }
+.card-s .go { margin-top: auto; padding-top: 6px; font-weight: 600; font-size: 0.95rem; color: var(--accent); }
+
+// ---------- Home: writing list ----------
+#listing-home-writing .quarto-listing-table { font-size: 1rem; }
+#listing-home-writing table { width: 100%; border-collapse: collapse; }
+#listing-home-writing thead, #listing-home-writing th { display: none !important; }
+#listing-home-writing td { padding: 14px 12px 14px 0; border-bottom: 1px solid var(--line); vertical-align: baseline; }
+#listing-home-writing td:first-child { color: var(--mute); white-space: nowrap; width: 9rem; }
+#listing-home-writing a { font-family: "Source Serif 4", Georgia, serif; font-size: 1.15rem; font-weight: 600; color: var(--ink); }
+#listing-home-writing a:hover { color: var(--accent); }
+.more { margin-top: 18px; font-weight: 600; }
+
+// ---------- Home: background ----------
+.timeline .row-t { display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.timeline .when { flex: 0 0 140px; color: var(--mute); font-size: 0.95rem; }
+.timeline .what { flex: 1 1 300px; }
+.timeline .what strong { display: block; font-size: 1.06rem; font-weight: 600; }
+.timeline .what span { color: var(--mute); font-size: 0.95rem; }
+.tools { margin: 20px 0 0; line-height: 1.6; }
+
+// ---------- Home: call to action ----------
+.cta-band { background: var(--soft); border: 1px solid var(--line); border-radius: 14px; padding: 40px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 32px; }
+.cta-band h2 { font-family: "Source Serif 4", Georgia, serif; font-size: 2rem; margin: 0; border: 0; padding: 0; }
+.cta-band p { margin: 10px 0 0; color: var(--mute); line-height: 1.6; max-width: 36em; font-size: 1.05rem; }
+.home-end { padding-bottom: 96px; }
+
+// ---------- Inner pages: titles and prose ----------
+.quarto-title-block h1, #title-block-header h1, h1.title { font-family: "Source Serif 4", Georgia, serif; font-weight: 700; font-size: clamp(2rem, 4vw, 2.7rem); line-height: 1.15; margin-bottom: 0.5rem; }
+.quarto-title .subtitle, p.subtitle { color: var(--mute); font-size: 1.2rem; line-height: 1.5; }
+main.content h2 { border-bottom: 0; padding-bottom: 0; font-family: "Source Serif 4", Georgia, serif; font-weight: 700; font-size: 1.7rem; margin-top: 2.6rem; }
+main.content h3 { font-family: "Source Serif 4", Georgia, serif; font-weight: 600; font-size: 1.25rem; margin-top: 1.8rem; }
+main.content p, main.content li { line-height: 1.7; }
+main.content ul { padding-left: 1.2rem; }
+main.content blockquote { border-left: 3px solid var(--accent); color: var(--mute); padding-left: 1rem; }
+#quarto-margin-sidebar .sidebar-title, #TOC .toc-title { font-size: 0.8rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--mute); }
+#TOC a { color: var(--mute); }
+#TOC a.active, #TOC a:hover { color: var(--accent); }
+
+// ---------- Work: stories ----------
+.story { border-left: 3px solid var(--accent); padding: 4px 0 4px 26px; margin: 3.2rem 0; }
+.story .tag { margin: 0 0 4px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+.story h2 { margin-top: 0 !important; }
+.story p { margin: 0 0 0.9rem; }
+.story .limit { background: var(--soft); border-radius: 8px; padding: 14px 18px; margin-top: 1.1rem; }
+.story .limit p { margin: 0; }
+.story .limit strong { color: var(--accent); }
+.story .links { margin-top: 1rem; font-weight: 600; }
+.lede { font-size: 1.2rem; line-height: 1.6; color: var(--mute); }
+
+// ---------- Papers ----------
+.pubs-wrap ul { list-style: none; padding-left: 0 !important; }
+.pubs-wrap li { padding: 14px 0; border-bottom: 1px solid var(--line); }
+.pubs-wrap li:last-child { border-bottom: 0; }
+.pubs-wrap .t { font-weight: 600; }
+.pubs-wrap .m { color: var(--mute); font-size: 0.95rem; }
+
+// ---------- Writing listing ----------
+.quarto-listing-default .list { margin-top: 0; }
+.quarto-listing .listing-title { font-family: "Source Serif 4", Georgia, serif; font-weight: 600; }
+.quarto-listing .listing-categories .listing-category { border-radius: 999px; }
+div.quarto-post .listing-categories .listing-category, .quarto-grid-item .listing-categories .listing-category { color: var(--mute); border-color: var(--mute); }
+// Listing titles are h2 for heading order (see _tools/post-render.ts); keep the h3 look.
+main.content h2.listing-title { font-size: 1.25rem; line-height: 1.2; margin: 0; padding: 0; }
+
+// ---------- Article template pieces ----------
+.summary-box { background: var(--soft); border: 1px solid var(--line); border-radius: 10px; padding: 16px 20px; margin: 1.5rem 0; }
+.summary-box p:last-child { margin-bottom: 0; }
+.summary-box .label, .not-show .label { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin-bottom: 4px; }
+.not-show { border: 1.5px dashed var(--accent); border-radius: 10px; padding: 16px 20px; margin: 2rem 0; }
+.not-show p:last-child { margin-bottom: 0; }
+.meta-line { color: var(--mute); font-size: 0.95rem; }
+
+// ---------- Small screens ----------
+@media (max-width: 576px) {
+  .wrap { padding: 0 20px; }
+  .hero .wrap { padding-top: 56px; padding-bottom: 56px; }
+  .section { padding-top: 64px; }
+  .band { margin-top: 64px; }
+  .cta-band { padding: 28px 22px; }
+  .portrait img { width: 200px; height: 200px; }
+  #listing-home-writing td:first-child { display: block; width: auto; padding-bottom: 0; border-bottom: 0; }
+}
+
+// The page description is for search results and link previews; the subtitle already says it on the page.
+#title-block-header .description { display: none; }
+// The home page's <main> landmark is a plain wrapper: no space of its own, and its sections keep the
+// spacing they had as direct children of #quarto-content (Quarto's `#quarto-content > *` rule).
+#main-content { margin: 0; padding: 0; }
+#main-content > #title-block-header:empty { display: none; }
+#quarto-content #main-content > * { padding-top: 0; }
+@media (min-width: 992px) { #quarto-content #main-content > * { padding-top: 14px; } }

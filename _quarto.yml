@@ -1,0 +1,73 @@
+project:
+  type: website
+  output-dir: _site
+  post-render: _tools/post-render.ts
+  resources:
+    - robots.txt
+    - assets/fonts/LICENSE-*.txt
+    - assets/fonts/source-serif-4-latin-wght-italic.woff2
+    - assets/headshot-*
+
+website:
+  title: "Hasnain Ali"
+  site-url: https://hasnainiitd.github.io
+  search: false
+  description: "Senior Data Analyst, Department of Education (Victoria). I turn complex, imperfect data into evidence people can act on."
+  favicon: assets/favicon.svg
+  image: assets/social-card.png
+  image-alt: "Hasnain Ali: I turn complex, imperfect data into evidence people can act on."
+  open-graph:
+    locale: en_AU
+    site-name: "Hasnain Ali"
+  twitter-card:
+    card-style: summary_large_image
+  navbar:
+    pinned: true
+    search: false
+    right:
+      - text: "Work"
+        href: work.qmd
+      - text: "Writing"
+        href: writing.qmd
+      - text: "About"
+        href: about.qmd
+    tools:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/hasnainalik/
+        text: "LinkedIn"
+      - icon: github
+        href: https://github.com/Capitolhill
+        text: "GitHub"
+  page-footer:
+    border: false
+    left: "Melbourne, Australia. Views are my own. The gaps in the dot pattern on the home page are deliberate: every dataset has them."
+    right:
+      - text: "Papers"
+        href: papers.qmd
+      - icon: linkedin
+        href: https://www.linkedin.com/in/hasnainalik/
+        aria-label: LinkedIn
+      - icon: github
+        href: https://github.com/Capitolhill
+        aria-label: GitHub
+
+format:
+  html:
+    theme:
+      light: styles/light.scss
+      dark: styles/dark.scss
+    include-in-header: include/head.html
+    include-after-body: include/after.html
+    lang: en-AU
+    html-math-method: plain
+    respect-user-color-scheme: true
+    toc: false
+    smooth-scroll: true
+    anchor-sections: false
+    link-external-icon: false
+    link-external-newwindow: true
+    grid:
+      sidebar-width: 220px
+      body-width: 740px
+      margin-width: 240px
+      gutter-width: 2.5rem
