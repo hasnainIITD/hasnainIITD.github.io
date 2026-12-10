@@ -59,7 +59,7 @@ listing:
 <div class="cards">
 <article class="card-s feature reveal"><p class="tag">Education policy</p><h3><a href="work.html#education">Where do young people go after school?</a></h3><p>Analysing post-school pathways and outcomes with linked data, in Python and PySpark. Method and scope only; findings stay within the Department.</p><span class="go">Read the story</span></article>
 <article class="card-s reveal"><p class="tag">Public data</p><h3><a href="work.html#public-data">What a Closing the Gap chart can and cannot say</a></h3><p>Youth engagement in work, study or training for Aboriginal and Torres Strait Islander people, built from published data with its limits written beside it. Code is open.</p><span class="go">Read the story</span></article>
-<article class="card-s reveal"><p class="tag">Airport operations</p><h3><a href="work.html#airport">Advice air traffic controllers can question</a></h3><p>I-MATE, a deep reinforcement learning tool for aircraft pushback timing, tested with seven certified controllers. In pre-operational testing.</p><span class="go">Read the story</span></article>
+<article class="card-s reveal"><p class="tag">Airport operations</p><h3><a href="work.html#airport">Advice air traffic controllers can question</a></h3><p>I-MATE (Intelligent Departure Metering Advisory Tool), a deep reinforcement learning tool for aircraft pushback timing, tested with seven certified controllers. In pre-operational testing.</p><span class="go">Read the story</span></article>
 <article class="card-s reveal"><p class="tag">Road safety</p><h3><a href="work.html#road-safety">What road crash reports leave out</a></h3><p>Newspaper crash reports coded to show how gaps and reporting bias could mislead safety policy.</p><span class="go">Read the story</span></article>
 <article class="card-s reveal"><p class="tag">Engineering delivery</p><h3><a href="work.html#delivery">Reporting a director could act on</a></h3><p>Management reports in advanced Excel across 10 project teams on a fusion energy project, used to decide where to help and where to hold to account.</p><span class="go">Read the story</span></article>
 </div>
@@ -78,7 +78,7 @@ listing:
 <h2>Background</h2>
 <div class="timeline">
 <div class="row-t"><div class="when">2026 to now</div><div class="what"><strong>Senior Data Analyst</strong><span>Department of Education, Victoria</span></div></div>
-<div class="row-t"><div class="when">2022 to 2026</div><div class="what"><strong>Research Fellow (Data Scientist)</strong><span>Nanyang Technological University, Singapore</span></div></div>
+<div class="row-t"><div class="when">2022 to 2026</div><div class="what"><strong>Research Fellow</strong><span>Nanyang Technological University, Singapore</span></div></div>
 <div class="row-t"><div class="when">2018 to 2022</div><div class="what"><strong>PhD, airport operations and machine learning</strong><span>Nanyang Technological University, Singapore</span></div></div>
 <div class="row-t"><div class="when">2016 to 2018</div><div class="what"><strong>MTech, Civil Engineering</strong><span>Indian Institute of Technology Delhi</span></div></div>
 </div>

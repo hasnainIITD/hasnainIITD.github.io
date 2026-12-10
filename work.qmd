@@ -30,7 +30,7 @@ toc-depth: 2
 
 **The question.** Are young Aboriginal and Torres Strait Islander people in Victoria fully engaged in work, study or training, and is that moving towards the national target of 67% by 2031?
 
-**What I did.** I built a public chart and a reproducible pipeline from published Productivity Commission data (Closing the Gap Information Repository, Table CtG7A.1, drawn from the Australian Bureau of Statistics Census, 2001 to 2021). The scripts download, process, test and publish the chart. The code is open under the MIT licence and the data carry their original CC BY 4.0 licence.
+**What I did.** I built a public chart and a reproducible pipeline from published Productivity Commission data (Closing the Gap Information Repository, Table CtG7A.1, drawn from the Australian Bureau of Statistics Census, 2001 to 2021). The scripts download, process, test and publish the chart. The code is open under the MIT licence and the data carry their original Creative Commons Attribution (CC BY 4.0) licence.
 
 **What it gave.** In 2021, 65.5% of Aboriginal Victorians aged 15 to 24 were fully engaged, up from 59.7% in 2001. Nationally the figure was 58.0%, against a trajectory of 60.5% for that year.
 

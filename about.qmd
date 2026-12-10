@@ -29,12 +29,12 @@ How to persuade policy audiences, through a University of Melbourne micro-creden
 
 ## Teaching and talks
 
-I taught at Nanyang Technological University between 2019 and 2025: Airport Operations and Systems, Introduction to Data Science and AI, and air traffic control laboratories. I co-supervised six research students (one PhD, two master's and three undergraduate) across three institutions. I have run workshops on scientific presentation and on data exploration with Python, and given invited talks at [Optimization4All](https://youtu.be/m-ihxBsfz6g) (August 2025) and [the University of Melbourne](https://youtu.be/lwNlD7z4Ll8).
+I taught at Nanyang Technological University between 2019 and 2025: Airport Operations and Systems, Introduction to Data Science and AI, and air traffic control laboratories. I co-supervised six research students (one PhD, two master's and three undergraduate) across three institutions. I have run workshops on scientific presentation and on data exploration with Python, and given invited talks at [Optimization4All](https://youtu.be/m-ihxBsfz6g) (August 2025) and an [OPTIMA research seminar at the University of Melbourne](https://youtu.be/lwNlD7z4Ll8) (2026).
 
 ## Other work
 
 - Winner, OPTIMA 2026 hackathon on airport scheduling, with Andrey Sherstyuk. OPTIMA is the Australian Research Council Training Centre in Optimisation Technologies, Integrated Methodologies and Applications.
-- Program Chair, AI for Air Transportation workshop at AAAI-26, Singapore.
+- Program Chair, AI for Air Transportation workshop at AAAI-26, the Association for the Advancement of Artificial Intelligence conference, Singapore.
 - Reviewer for IEEE Transactions on Intelligent Transportation Systems, Transportation Research Part C, Advanced Engineering Informatics and other journals.
 
 ## Read more
