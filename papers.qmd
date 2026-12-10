@@ -1,5 +1,6 @@
 ---
 title: "Selected papers"
+description: "Selected papers by Hasnain Ali on airport operations, optimisation and machine learning, 2019 to 2026."
 subtitle: "Research on airport operations, optimisation and machine learning, 2019 to 2026."
 aliases:
   - /publications/

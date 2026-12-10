@@ -1,13 +1,17 @@
 project:
   type: website
   output-dir: _site
+  post-render: _tools/post-render.ts
   resources:
     - robots.txt
-    - assets/fonts/*
+    - assets/fonts/LICENSE-*.txt
+    - assets/fonts/source-serif-4-latin-wght-italic.woff2
+    - assets/headshot-*
 
 website:
   title: "Hasnain Ali"
   site-url: https://hasnainiitd.github.io
+  search: false
   description: "Senior Data Analyst, Department of Education (Victoria). I turn complex, imperfect data into evidence people can act on."
   favicon: assets/favicon.svg
   image: assets/social-card.png
@@ -52,10 +56,11 @@ format:
     theme:
       light: styles/light.scss
       dark: styles/dark.scss
-    css: assets/fonts.css
     include-in-header: include/head.html
     include-after-body: include/after.html
     lang: en-AU
+    html-math-method: plain
+    respect-user-color-scheme: true
     toc: false
     smooth-scroll: true
     anchor-sections: false

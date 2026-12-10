@@ -1,5 +1,6 @@
 ---
 title: "About"
+description: "About Hasnain Ali, a data analyst in Melbourne who works where decisions outrun the evidence: background, how I think about evidence, teaching and talks."
 subtitle: "A data analyst in Melbourne who works where decisions outrun the evidence."
 ---
 

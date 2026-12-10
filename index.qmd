@@ -29,7 +29,7 @@ listing:
 <p class="sub">And I say plainly what the data cannot show. I work on questions where public services must decide with incomplete information.</p>
 <div class="btn-row"><a class="cta" href="#work">See selected work</a><a class="cta ghost" href="https://www.linkedin.com/in/hasnainalik/">LinkedIn</a><a class="cta ghost" href="https://github.com/Capitolhill">GitHub</a></div>
 </div>
-<div class="portrait"><img src="assets/headshot.jpg" alt="Hasnain Ali" width="260" height="260"></div>
+<div class="portrait"><picture><source type="image/avif" srcset="assets/headshot-260.avif 260w, assets/headshot-520.avif 520w" sizes="(max-width: 576px) 200px, 260px"><source type="image/webp" srcset="assets/headshot-260.webp 260w, assets/headshot-520.webp 520w" sizes="(max-width: 576px) 200px, 260px"><img src="assets/headshot-520.jpg" srcset="assets/headshot-260.jpg 260w, assets/headshot-520.jpg 520w" sizes="(max-width: 576px) 200px, 260px" alt="Portrait of Hasnain Ali" width="260" height="260" fetchpriority="high"></picture></div>
 </div>
 </section>
 

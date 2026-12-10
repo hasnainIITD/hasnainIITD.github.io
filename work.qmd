@@ -1,5 +1,6 @@
 ---
 title: "Work"
+description: "Hasnain Ali's work in five stories: education policy, Closing the Gap public data, airport operations, road safety and engineering delivery. The question, what I did, what it gave, and what it does not show."
 subtitle: "Five stories: the question, what I did, what it gave, and what it does not show."
 aliases:
   - /projects/

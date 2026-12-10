@@ -130,11 +130,11 @@ main.content blockquote { border-left: 3px solid var(--accent); color: var(--mut
 .lede { font-size: 1.2rem; line-height: 1.6; color: var(--mute); }
 
 // ---------- Papers ----------
-ul.pubs { list-style: none; padding-left: 0 !important; }
-ul.pubs li { padding: 14px 0; border-bottom: 1px solid var(--line); }
-ul.pubs li:last-child { border-bottom: 0; }
-ul.pubs .t { font-weight: 600; }
-ul.pubs .m { color: var(--mute); font-size: 0.95rem; }
+.pubs-wrap ul { list-style: none; padding-left: 0 !important; }
+.pubs-wrap li { padding: 14px 0; border-bottom: 1px solid var(--line); }
+.pubs-wrap li:last-child { border-bottom: 0; }
+.pubs-wrap .t { font-weight: 600; }
+.pubs-wrap .m { color: var(--mute); font-size: 0.95rem; }
 
 // ---------- Writing listing ----------
 .quarto-listing-default .list { margin-top: 0; }
@@ -159,3 +159,6 @@ ul.pubs .m { color: var(--mute); font-size: 0.95rem; }
   .portrait img { width: 200px; height: 200px; }
   #listing-home-writing td:first-child { display: block; width: auto; padding-bottom: 0; border-bottom: 0; }
 }
+
+// The page description is for search results and link previews; the subtitle already says it on the page.
+#title-block-header .description { display: none; }

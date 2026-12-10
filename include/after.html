@@ -10,4 +10,9 @@
   }, { rootMargin: '0px 0px -6% 0px' });
   els.forEach(function (el) { io.observe(el); });
 })();
+window.addEventListener('load', function () {
+  if (!('FontFace' in window)) return;
+  new FontFace('Source Serif 4', 'url(/assets/fonts/source-serif-4-latin-wght-italic.woff2) format("woff2")', { style: 'italic', weight: '400 700' })
+    .load().then(function (f) { document.fonts.add(f); }, function () {});
+});
 </script>

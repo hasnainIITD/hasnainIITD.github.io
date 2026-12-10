@@ -1,5 +1,6 @@
 ---
 title: "Writing"
+description: "Writing by Hasnain Ali on data, statistics and decisions, including articles published on Medium."
 subtitle: "Finished pieces on data, statistics and decisions."
 aliases:
   - /blog/
