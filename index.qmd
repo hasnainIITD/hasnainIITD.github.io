@@ -20,6 +20,8 @@ listing:
     categories: false
 ---
 
+<main id="main-content">
+
 <section class="hero">
 {{< include assets/dots.html >}}
 <div class="wrap">
@@ -91,3 +93,5 @@ listing:
 <a class="cta" href="https://www.linkedin.com/in/hasnainalik/">Message me on LinkedIn</a>
 </div>
 </section>
+
+</main>

@@ -140,6 +140,9 @@ main.content blockquote { border-left: 3px solid var(--accent); color: var(--mut
 .quarto-listing-default .list { margin-top: 0; }
 .quarto-listing .listing-title { font-family: "Source Serif 4", Georgia, serif; font-weight: 600; }
 .quarto-listing .listing-categories .listing-category { border-radius: 999px; }
+div.quarto-post .listing-categories .listing-category, .quarto-grid-item .listing-categories .listing-category { color: var(--mute); border-color: var(--mute); }
+// Listing titles are h2 for heading order (see _tools/post-render.ts); keep the h3 look.
+main.content h2.listing-title { font-size: 1.25rem; line-height: 1.2; margin: 0; padding: 0; }
 
 // ---------- Article template pieces ----------
 .summary-box { background: var(--soft); border: 1px solid var(--line); border-radius: 10px; padding: 16px 20px; margin: 1.5rem 0; }

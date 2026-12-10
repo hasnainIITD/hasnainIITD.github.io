@@ -35,6 +35,31 @@ for (const file of htmlFiles(outDir)) {
   } else {
     html = html.replace(/<script src="([^"]+)"><\/script>/g, '<script src="$1" defer></script>');
     html = html.replace(/<link href="[^"]*site_libs\/bootstrap\/bootstrap-icons\.css" rel="stylesheet">\n?/, "");
+    // Titles: "Work | Hasnain Ali" rather than Quarto's en dash suffix, and no second name on the home page.
+    html = html.replace(/(<title>|<meta (?:property|name)="(?:og|twitter):title" content=")([^<"]*) – Hasnain Ali(<\/title>|")/g,
+      (_m, open, title, close) => open + (title.includes("Hasnain Ali") ? title : `${title} | Hasnain Ali`) + close);
+    // Canonical address and Open Graph URL; the 404 page is kept out of search results.
+    const rel = file.slice(outDir.length + 1);
+    const url = `${siteUrl}/${rel === "index.html" ? "" : rel}`;
+    if (!html.includes('rel="canonical"')) {
+      const extra = rel === "404.html" ? '<meta name="robots" content="noindex">'
+        : `<link rel="canonical" href="${url}">\n<meta property="og:url" content="${url}">\n<meta property="og:type" content="website">`;
+      html = html.replace("</head>", `${extra}\n</head>`);
+    }
+    // Quarto gives three <link> tags each of these ids, and ids must be unique; its script now finds them by data-sheet.
+    for (const id of ["quarto-bootstrap", "quarto-text-highlighting-styles"]) {
+      html = html.replaceAll(`id="${id}"`, `data-sheet="${id}"`)
+        .replaceAll(`link#${id}`, `link[data-sheet=${id}]`)
+        .replaceAll(`sheetNode.id === "${id}"`, `sheetNode.dataset.sheet === "${id}"`);
+    }
+    // Footer icon links: the name goes on the link itself, and the icon is decorative.
+    html = html.replace(/(<a class="nav-link" href="[^"]*")>\s*<i class="(bi bi-[a-z]+)" role="img" aria-label="([^"]+)">\s*<\/i>\s*/g,
+      '$1 aria-label="$3"><i class="$2" aria-hidden="true"></i>');
+    // Listing entries sit directly under the page title, so they are level-two headings.
+    html = html.replace(/<h3 class="no-anchor listing-title">([\s\S]*?)<\/h3>/g, '<h2 class="no-anchor listing-title">$1</h2>');
+    // Headings (the largest text on each page) wait for the serif font, so ask for it straight away.
+    html = html.replace(/<link href="([^"]*)site_libs\/bootstrap\/bootstrap-[0-9a-f]+\.min\.css"/,
+      (m, prefix) => `<link rel="preload" href="${prefix}site_libs/bootstrap/assets/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>\n${m}`);
     // Footnote pop-up styles are not needed for the first paint.
     html = html.replace(/(<link href="[^"]*tippy\.css" rel="stylesheet">)\n?([\s\S]*)<\/body>/, "$2$1\n</body>");
     // The dark theme only blocks the first paint for readers whose system is in dark mode.
@@ -49,6 +74,12 @@ for (const file of htmlFiles(outDir)) {
 
   if (html !== before) Deno.writeTextFileSync(file, html);
 }
+
+// The sitemap names the home page by its canonical address.
+try {
+  const sitemap = `${outDir}/sitemap.xml`;
+  Deno.writeTextFileSync(sitemap, Deno.readTextFileSync(sitemap).replace(`<loc>${siteUrl}/index.html</loc>`, `<loc>${siteUrl}/</loc>`));
+} catch { /* no sitemap on partial renders */ }
 
 for (const name of ["bootstrap-icons.css", "bootstrap-icons.woff"]) {
   try { Deno.removeSync(`${outDir}/site_libs/bootstrap/${name}`); } catch { /* already gone */ }
