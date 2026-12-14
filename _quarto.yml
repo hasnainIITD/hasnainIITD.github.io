@@ -29,6 +29,8 @@ website:
         href: work.qmd
       - text: "Writing"
         href: writing.qmd
+      - text: "Talks"
+        href: talks.qmd
       - text: "About"
         href: about.qmd
     tools:

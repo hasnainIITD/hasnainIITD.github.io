@@ -1,0 +1,160 @@
+---
+title: "Talks"
+description: "Recorded talks, a podcast and a workshop paper by Hasnain Ali on AI decision support for airport operations, with links to each chapter."
+subtitle: "Recordings of my talks on decision support for air traffic control, with a link to each chapter."
+aliases:
+  - /talks/
+toc: true
+toc-title: "On this page"
+toc-depth: 2
+---
+
+Each entry says what the talk covers and who it suits. Chapter links open the recording at that point.
+
+::: {.story .talk}
+<p class="tag">Research seminar</p>
+
+## Building and Validating an AI Scheduling System at Singapore Changi Airport {#optima-2026}
+
+::: {.venue}
+OPTIMA research seminar (Australian Research Council Training Centre in Optimisation Technologies, Integrated Methodologies and Applications), Melbourne Connect, Carlton, hybrid. 3 June 2026. Recording 34 minutes.
+:::
+
+**What it covers.** How I-MATE (Intelligent Departure Metering Advisory Tool), a deep reinforcement learning tool, learns when aircraft should push back so they wait at the gate instead of in a queue on the taxiway, and how it was built and tested in a simulator of Changi Airport. The second half asks what changes when the tool advises real air traffic controllers: they cleared one area at a time and favoured first come, first served, while the tool planned for the whole airfield. It closes on what is still unsolved: certifying a neural network for safety-critical use, and the differences between controllers.
+
+**Good for:** anyone putting decision support or AI advice in front of frontline staff, and optimisation audiences.
+
+::: {.chapters}
+<p class="label">Chapters</p>
+
+- [[0:00]{.t} Outline](https://www.youtube.com/watch?v=lwNlD7z4Ll8&t=0s)
+- [[1:24]{.t} Why busy airports congest](https://www.youtube.com/watch?v=lwNlD7z4Ll8&t=1m24s)
+- [[6:00]{.t} What departure metering is](https://www.youtube.com/watch?v=lwNlD7z4Ll8&t=6m0s)
+- [[9:23]{.t} The research question: less taxi delay without starving the runway](https://www.youtube.com/watch?v=lwNlD7z4Ll8&t=9m23s)
+- [[10:06]{.t} Building the simulator and the decision model](https://www.youtube.com/watch?v=lwNlD7z4Ll8&t=10m6s)
+- [[14:33]{.t} Results in simulation: delay, conflicts, throughput, fuel](https://www.youtube.com/watch?v=lwNlD7z4Ll8&t=14m33s)
+- [[19:42]{.t} Audience questions on throughput and gate holds](https://www.youtube.com/watch?v=lwNlD7z4Ll8&t=19m42s)
+- [[23:26]{.t} Part two: advising real controllers](https://www.youtube.com/watch?v=lwNlD7z4Ll8&t=23m26s)
+- [[27:07]{.t} How controllers worked differently from the tool](https://www.youtube.com/watch?v=lwNlD7z4Ll8&t=27m7s)
+- [[28:57]{.t} Compliance, the 25.6% result and its limits](https://www.youtube.com/watch?v=lwNlD7z4Ll8&t=28m57s)
+- [[32:32]{.t} Conclusions and open problems](https://www.youtube.com/watch?v=lwNlD7z4Ll8&t=32m32s)
+:::
+
+::: {.links}
+[Recording](https://www.youtube.com/watch?v=lwNlD7z4Ll8) · [Event page](https://optima.org.au/events/seminar-03-june-2026-1600-aest/) · [LinkedIn post](https://www.linkedin.com/posts/operationsresearch-optimisation-decisionmaking-share-7465969384704937984-omwk/)
+:::
+:::
+
+::: {.story .talk}
+<p class="tag">Online talk</p>
+
+## Manage Airport Congestion {#optimization4all-2025}
+
+::: {.venue}
+Optimization4All, online. August 2025. Recording about 50 minutes including questions.
+:::
+
+**What it covers.** Starts with why I came to optimisation, from rationing water while growing up in Rajasthan. Then the I-MATE work: departure metering, why models built on simplified equations lose much of their benefit under real uncertainty, the learning-based alternative, results in simulation, and the study with seven controllers. The last part introduces a newer direction, using machine learning inside optimisation solvers for problems such as gate assignment, followed by questions on trust, fairness between airlines and what it takes to move a tool towards operations.
+
+**Good for:** optimisation and operations research audiences, and anyone interested in how a researcher picks problems.
+
+::: {.chapters}
+<p class="label">Chapters</p>
+
+- [[0:22]{.t} From water scarcity to optimisation](https://www.youtube.com/watch?v=m-ihxBsfz6g&t=22s)
+- [[4:48]{.t} Why busy airports congest](https://www.youtube.com/watch?v=m-ihxBsfz6g&t=4m48s)
+- [[9:34]{.t} Departure metering explained](https://www.youtube.com/watch?v=m-ihxBsfz6g&t=9m34s)
+- [[11:57]{.t} Model-based methods and their limits under uncertainty](https://www.youtube.com/watch?v=m-ihxBsfz6g&t=11m57s)
+- [[16:10]{.t} Results without a human in the loop](https://www.youtube.com/watch?v=m-ihxBsfz6g&t=16m10s)
+- [[19:22]{.t} Testing with seven controllers](https://www.youtube.com/watch?v=m-ihxBsfz6g&t=19m22s)
+- [[23:15]{.t} Compliance, delay and controller ratings](https://www.youtube.com/watch?v=m-ihxBsfz6g&t=23m15s)
+- [[26:17]{.t} Questions: inputs, uncertainty, cost and readiness](https://www.youtube.com/watch?v=m-ihxBsfz6g&t=26m17s)
+- [[34:04]{.t} New direction: machine learning inside optimisation solvers](https://www.youtube.com/watch?v=m-ihxBsfz6g&t=34m4s)
+- [[45:00]{.t} Questions: trust, personalised automation and fairness](https://www.youtube.com/watch?v=m-ihxBsfz6g&t=45m0s)
+:::
+
+::: {.links}
+[Recording](https://www.youtube.com/watch?v=m-ihxBsfz6g)
+:::
+:::
+
+::: {.story .talk}
+<p class="tag">Workshop paper</p>
+
+## I-MATE for Airport Airside Congestion Management {#neurips-2024}
+
+::: {.venue}
+Muslims in ML workshop at NeurIPS 2024 (Conference on Neural Information Processing Systems), Vancouver. December 2024. With Sameer Alam.
+:::
+
+**What it covers.** The workshop paper on I-MATE: deep reinforcement learning that decides when aircraft should push back, moving waiting time from taxiways to gates. In validation experiments with controllers, taxi delay was 25.6% lower as they followed more of the advice, with runway throughput 3.2% lower.
+
+::: {.links}
+[Abstract](https://neurips.cc/virtual/2024/109135) · [Paper](https://openreview.net/pdf?id=wJjoa2soDY)
+:::
+:::
+
+::: {.story .talk}
+<p class="tag">Short video</p>
+
+## Introducing I-MATE {#airshow-2024}
+
+::: {.venue}
+Singapore Airshow 2024, Air Traffic Management Research Institute showcase, Nanyang Technological University. Short video (about 3 minutes).
+:::
+
+**What it covers.** A short narrated walkthrough of the I-MATE interface: a flight dashboard with pushback recommendations and a map of traffic on the airfield, in autonomous and advisory modes.
+
+::: {.links}
+[Video (NTU)](https://www.ntu.edu.sg/atmri/news-events/video-gallery/I-MATE) · [YouTube copy](https://www.youtube.com/watch?v=y3ZoS9jlmz4)
+:::
+:::
+
+::: {.story .talk}
+<p class="tag">Podcast</p>
+
+## Advancing Airport Traffic Control {#podcast-2023}
+
+::: {.venue}
+High Impact Thesis podcast, episode 27, NTU. 23 July 2023. No transcript.
+:::
+
+**What it covers** (from the episode description): building machine learning models from past airport traffic data to reduce delays in real time, why operators can hesitate to adopt such tools, and finding purpose in research.
+
+**Good for:** a general audience.
+
+::: {.links}
+[Listen on Spotify](https://open.spotify.com/episode/5NLQH08f0fwHp288h19BOj)
+:::
+:::
+
+::: {.story .talk}
+<p class="tag">Online talk</p>
+
+## Intelligent Airport Congestion Management {#ncodex-2022}
+
+::: {.venue}
+NcodeX PhD Talks, episode 15, online. November 2022. Recording about 48 minutes including questions.
+:::
+
+**What it covers.** The PhD work on departure metering in about 20 minutes: why airport congestion matters for fuel and for passengers with connections, the learning-based approach, and results in simulation at Changi. Then its limits (advice that can change suddenly, which controllers may not trust) and the plan to test with controllers. A long question session covers smaller airports, uses in other fields such as traffic signals and manufacturing, sustainability, and advice for early-career researchers.
+
+**Good for:** students and general technical audiences.
+
+::: {.chapters}
+<p class="label">Chapters</p>
+
+- [[2:48]{.t} Why airport congestion matters](https://www.youtube.com/watch?v=LMwXTAPmOL0&t=2m48s)
+- [[5:50]{.t} Departure metering explained](https://www.youtube.com/watch?v=LMwXTAPmOL0&t=5m50s)
+- [[7:22]{.t} Why simplified models struggle under uncertainty](https://www.youtube.com/watch?v=LMwXTAPmOL0&t=7m22s)
+- [[8:45]{.t} The learning-based approach](https://www.youtube.com/watch?v=LMwXTAPmOL0&t=8m45s)
+- [[13:29]{.t} Results in simulation](https://www.youtube.com/watch?v=LMwXTAPmOL0&t=13m29s)
+- [[21:18]{.t} Limitations and next steps](https://www.youtube.com/watch?v=LMwXTAPmOL0&t=21m18s)
+- [[23:05]{.t} Questions: innovation, smaller airports, other fields, sustainability](https://www.youtube.com/watch?v=LMwXTAPmOL0&t=23m5s)
+- [[42:00]{.t} Advice for early-career researchers](https://www.youtube.com/watch?v=LMwXTAPmOL0&t=42m0s)
+:::
+
+::: {.links}
+[Recording](https://www.youtube.com/watch?v=LMwXTAPmOL0)
+:::
+:::

@@ -29,7 +29,7 @@ How to persuade policy audiences, through a University of Melbourne micro-creden
 
 ## Teaching and talks
 
-I taught at Nanyang Technological University between 2019 and 2025: Airport Operations and Systems, Introduction to Data Science and AI, and air traffic control laboratories. I co-supervised six research students (one PhD, two master's and three undergraduate) across three institutions. I have run workshops on scientific presentation and on data exploration with Python, and given invited talks at [Optimization4All](https://youtu.be/m-ihxBsfz6g) (August 2025) and an [OPTIMA research seminar at the University of Melbourne](https://youtu.be/lwNlD7z4Ll8) (2026).
+I taught at Nanyang Technological University between 2019 and 2025: Airport Operations and Systems, Introduction to Data Science and AI, and air traffic control laboratories. I co-supervised six research students (one PhD, two master's and three undergraduate) across three institutions. I have run workshops on scientific presentation and on data exploration with Python, and given invited talks at [Optimization4All](https://youtu.be/m-ihxBsfz6g) (August 2025) and an [OPTIMA research seminar at the University of Melbourne](https://youtu.be/lwNlD7z4Ll8) (2026). Recordings, with links to each chapter, are on the [Talks](talks.qmd) page.
 
 ## Other work
 
@@ -39,7 +39,7 @@ I taught at Nanyang Technological University between 2019 and 2025: Airport Oper
 
 ## Read more
 
-[Work](work.qmd) · [Writing](writing.qmd) · [Selected papers](papers.qmd)
+[Work](work.qmd) · [Writing](writing.qmd) · [Talks](talks.qmd) · [Selected papers](papers.qmd)
 
 ## Say hello
 
