@@ -55,6 +55,8 @@ toc-depth: 2
 ::: {.limit}
 **What it does not show.** That the tool caused the lower delay. Both compared scenarios used I-MATE, there were seven controllers, and the scenario order was fixed. I-MATE is in pre-operational testing and is not in use at Changi.
 :::
+
+<p class="links"><a href="https://doi.org/10.1109/THMS.2026.3678568">Read the paper</a> · <a href="talks.html#optima-2026">Watch the seminar</a></p>
 :::
 
 ::: {.story}

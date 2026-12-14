@@ -129,6 +129,16 @@ main.content blockquote { border-left: 3px solid var(--accent); color: var(--mut
 .story .links { margin-top: 1rem; font-weight: 600; }
 .lede { font-size: 1.2rem; line-height: 1.6; color: var(--mute); }
 
+// ---------- Talks ----------
+.talk .venue p { color: var(--mute); font-size: 0.95rem; }
+.talk .chapters { margin: 1.1rem 0 0.4rem; }
+.talk .chapters .label { margin: 0 0 4px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--mute); }
+.talk .chapters ul { list-style: none; padding-left: 0 !important; margin: 0; columns: 2 18rem; column-gap: 2rem; }
+.talk .chapters li { break-inside: avoid; line-height: 1.45; padding: 3px 0; }
+.talk .chapters a { display: grid; grid-template-columns: 3.4em 1fr; color: var(--ink); text-decoration: none; }
+.talk .chapters a:hover { color: var(--accent); text-decoration: underline; }
+.talk .chapters .t { color: var(--accent); font-variant-numeric: tabular-nums; font-weight: 600; }
+
 // ---------- Papers ----------
 .pubs-wrap ul { list-style: none; padding-left: 0 !important; }
 .pubs-wrap li { padding: 14px 0; border-bottom: 1px solid var(--line); }
