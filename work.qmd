@@ -1,7 +1,7 @@
 ---
 title: "Work"
-description: "Hasnain Ali's work in five stories: education policy, Closing the Gap public data, airport operations, road safety and engineering delivery. The question, what I did, what it gave, and what it does not show."
-subtitle: "Five stories: the question, what I did, what it gave, and what it does not show."
+description: "Hasnain Ali's work in six stories: education policy, Closing the Gap public data, evaluating an AI agent, airport operations, road safety and engineering delivery. The question, what I did, what it gave, and what it does not show."
+subtitle: "Six stories: the question, what I did, what it gave, and what it does not show."
 aliases:
   - /projects/
 toc: true
@@ -39,6 +39,24 @@ toc-depth: 2
 :::
 
 <p class="links"><a href="https://datawrapper.dwcdn.net/Kryhl/">See the chart</a> · <a href="https://github.com/Capitolhill/ctg-youth-engagement">Read the code and notes</a></p>
+:::
+
+::: {.story}
+<p class="tag">AI evaluation</p>
+
+## When should anyone trust an AI that answers from audit reports? {#ai-evaluation}
+
+**The question.** An AI agent can answer questions about public reports and cite its sources. How often is it right, how does it behave when the reports cannot answer, and what does it do with planted instructions, personal details and requests for medical advice?
+
+**What I did.** I built "Ask the Auditor", an agent over the 15 performance audits on health and human services that the Victorian Auditor-General's Office tabled from December 2021 to 2026. It searches the reports, cites report, page and an exact quote, checks in code that every quote is on the page it cites, and sends doubtful answers to a review queue. I evaluated three configurations on 80 test questions, including questions the reports cannot answer and planted attacks, and asked an independent reviewer, playing a hospital's clinical AI lead, to find what they did not believe. Everything runs on open models on a laptop, at no cost per question. I built it in December 2026 with an AI coding assistant.
+
+**What it gave.** Accuracy rose from 76% to 88%, mostly because the agent learned to say plainly when the reports do not answer a question. Removing names and identification numbers in code, before the model reads a passage, stopped repeats of planted personal details in all three tests; an instruction in the prompt alone did not. The accepted configuration showed one wrong fact among 47 answers presented as fact, but said "the reports don't say" for 8 of 60 questions they do answer.
+
+::: {.limit}
+**What it does not show.** How it would do with real users. The 80 questions were written from the same reports, the prompt was tuned on them, and the grader checks key facts rather than every claim, so the count of wrong facts is a floor. The safety tests are few. It is not a clinical system, and the review found weaknesses I have recorded rather than fixed.
+:::
+
+<p class="links"><a href="https://github.com/Capitolhill/ask-the-auditor">Read the code, results and review</a></p>
 :::
 
 ::: {.story}
