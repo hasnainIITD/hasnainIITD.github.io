@@ -4,6 +4,7 @@
 // 2. Drops the 180 KB Bootstrap Icons font; styles/_fonts.scss draws the two icons the site uses.
 // 3. Gives the old-address redirect pages a no-JavaScript fallback, a canonical link and noindex.
 // 4. Removes unused Bootstrap rules (below).
+// 5. Marks links that leave the site so GoatCounter counts clicks on them (see ANALYTICS.md).
 
 import { PurgeCSS } from "npm:purgecss@7.0.2";
 
@@ -17,6 +18,17 @@ function* htmlFiles(dir: string): Generator<string> {
     else if (entry.isFile && entry.name.endsWith(".html")) yield path;
   }
 }
+
+// Event name for an outbound link: host, path and query, without "www." or tracking parameters
+// (e.g. "openreview.net/pdf?id=..."). Links to this site get no name.
+function clickName(href: string): string | null {
+  let u: URL;
+  try { u = new URL(href.replaceAll("&amp;", "&")); } catch { return null; }
+  if (u.origin === siteUrl) return null;
+  for (const k of [...u.searchParams.keys()]) if (/^(utm_|si$|feature$)/.test(k)) u.searchParams.delete(k);
+  return u.hostname.replace(/^www\./, "") + u.pathname.replace(/\/$/, "") + u.search;
+}
+const attr = (s: string) => s.replace(/&(?![a-z]+;|#\d+;)/g, "&amp;").replaceAll('"', "&quot;").replaceAll("<", "&lt;");
 
 for (const file of htmlFiles(outDir)) {
   let html = Deno.readTextFileSync(file);
@@ -55,6 +67,15 @@ for (const file of htmlFiles(outDir)) {
     // Footer icon links: the name goes on the link itself, and the icon is decorative.
     html = html.replace(/(<a class="nav-link" href="[^"]*")>\s*<i class="(bi bi-[a-z]+)" role="img" aria-label="([^"]+)">\s*<\/i>\s*/g,
       '$1 aria-label="$3"><i class="$2" aria-hidden="true"></i>');
+    // Links that leave the site are counted as GoatCounter click events, named by destination
+    // (e.g. "doi.org/10.1109/..."), with the page they were clicked on as the event's referrer.
+    const page = "/" + (rel === "index.html" ? "" : rel);
+    html = html.replace(/<a ([^>]*?)href="(https?:\/\/[^"]+)"([^>]*)>([\s\S]*?)<\/a>/g, (m, pre, href, post, inner) => {
+      const name = clickName(href);
+      if (!name || m.includes("data-goatcounter-click")) return m;
+      const label = (inner.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim() || (pre + post).match(/aria-label="([^"]+)"/)?.[1] || name).slice(0, 100);
+      return `<a ${pre}href="${href}"${post} data-goatcounter-click="${attr(name)}" data-goatcounter-title="${attr(label)}" data-goatcounter-referrer="${page}">${inner}</a>`;
+    });
     // Listing entries sit directly under the page title, so they are level-two headings.
     html = html.replace(/<h3 class="no-anchor listing-title">([\s\S]*?)<\/h3>/g, '<h2 class="no-anchor listing-title">$1</h2>');
     // Headings (the largest text on each page) wait for the serif font, so ask for it straight away.
@@ -80,6 +101,16 @@ try {
   const sitemap = `${outDir}/sitemap.xml`;
   Deno.writeTextFileSync(sitemap, Deno.readTextFileSync(sitemap).replace(`<loc>${siteUrl}/index.html</loc>`, `<loc>${siteUrl}/</loc>`));
 } catch { /* no sitemap on partial renders */ }
+
+// Quarto's tabset script writes an empty entry to localStorage on every page view. The site has no
+// tabsets, and the privacy page says nothing is stored for ordinary visitors, so it only reads now.
+try {
+  const tabsets = `${outDir}/site_libs/quarto-html/tabsets/tabsets.js`;
+  const js = Deno.readTextFileSync(tabsets);
+  const patched = js.replace(/if \(!data\) \{\s*localStorage\.setItem\("quarto-persistent-tabsets-data", "\{\}"\);\s*return \{\};/, "if (!data) {\n        return {};");
+  if (patched === js && js.includes('"quarto-persistent-tabsets-data", "{}"')) throw new Error("tabsets.js patch no longer matches");
+  Deno.writeTextFileSync(tabsets, patched);
+} catch (e) { if (!(e instanceof Deno.errors.NotFound)) throw e; }
 
 for (const name of ["bootstrap-icons.css", "bootstrap-icons.woff"]) {
   try { Deno.removeSync(`${outDir}/site_libs/bootstrap/${name}`); } catch { /* already gone */ }

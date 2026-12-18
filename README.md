@@ -13,11 +13,11 @@ A push to `master` runs `.github/workflows/publish.yml`, which renders the site 
 
 ## How the site is put together
 
-- Pages: `index.qmd` (Home), `work.qmd`, `writing.qmd`, `about.qmd`, `papers.qmd`, `404.qmd`.
+- Pages: `index.qmd` (Home), `work.qmd`, `writing.qmd`, `talks.qmd`, `about.qmd`, `papers.qmd`, `privacy.qmd`, `404.qmd`.
 - Medium articles are listed in `writing-external.yml`. New articles go in `posts/`; copy `posts/_article-template` to start one.
 - Styles: `styles/light.scss`, `styles/dark.scss`, shared rules in `styles/_components.scss`, fonts and icons in `styles/_fonts.scss`. Fonts are self-hosted and subset; see `assets/fonts/LICENSE-*.txt`.
 - `_tools/post-render.ts` runs after every render. It defers scripts, removes unused CSS (PurgeCSS, fetched from npm at build time), fixes page titles and metadata, and adds no-JavaScript fallbacks to the redirects from old addresses (`/publications/`, `/blog/`, `/projects/`).
-- No analytics, no cookies, no third-party scripts or fonts. `robots.txt` asks AI training crawlers not to collect the site.
+- Visits are counted with GoatCounter: no cookies, no third-party scripts or fonts. See `ANALYTICS.md` and the privacy page (`privacy.qmd`). `robots.txt` asks AI training crawlers not to collect the site.
 
 ## Rules for content
 

@@ -1,0 +1,22 @@
+---
+title: "Privacy"
+description: "How visits to Hasnain Ali's site are counted: GoatCounter, no cookies, no personal information kept."
+---
+
+Visits to this site are counted with [GoatCounter](https://www.goatcounter.com), an open-source counting service. The counting script is served from this site.
+
+**No cookies are set, and no personal information is kept.** The counter stores nothing in your browser.
+
+For each page view, GoatCounter records the page, the site or link that brought you here, your browser and operating system, your screen width, and your country (in a few large countries, the region). Clicks on links that leave this site, such as links to papers, talks, GitHub and LinkedIn, are counted the same way, with the link and the page it was on.
+
+GoatCounter does not store your internet address (IP address), and the counts cannot be linked to you. So that one visit is not counted twice, it holds your IP address and browser details in memory, never in its database, for up to eight hours, then discards them. Its [privacy policy](https://www.goatcounter.com/help/privacy) has the details.
+
+I use the counts only to see which pages are useful.
+
+If you use the light and dark switch, your browser remembers your choice on your own device. That setting is never sent anywhere.
+
+<p id="gc-status" hidden>This browser is set not to be counted.</p>
+
+<script>
+try { if (localStorage.getItem('skipgc') === 't') document.getElementById('gc-status').hidden = false; } catch (e) {}
+</script>
