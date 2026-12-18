@@ -26,7 +26,7 @@ On each browser you use (Safari, Chrome and so on, on each device):
 2. A pop-up should say "GoatCounter tracking is now DISABLED in this browser". If it says ENABLED, you have switched counting back on, so open the link again.
 3. To check, open https://hasnainiitd.github.io/privacy.html. It shows "This browser is set not to be counted" only in a browser you have switched off.
 
-This stores one item, `skipgc`, in that browser's localStorage, only for you. (The only other thing the site ever stores is the reader's light or dark choice, and only if they use the switch.) Private windows forget it. Safari can clear it after seven days without a visit to the site, so check the privacy page now and then. For a fixed home connection, you can also add your IP address under Settings, then Tracking, then "Ignore IPs".
+This stores one item, `skipgc`, in that browser's localStorage, only for you. Private windows forget it, and Safari can clear it after seven days without a visit to the site, so check the privacy page now and then. For a fixed home connection, you can also add your IP address under Settings, then Tracking, then "Ignore IPs". (The only other thing the site ever stores is a reader's light or dark choice, and only if they use the switch.)
 
 ## Removing analytics completely
 
